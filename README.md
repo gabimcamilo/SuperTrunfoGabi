@@ -1,0 +1,2 @@
+# SuperTrunfoGabi
+SuperTrunfoNovato
